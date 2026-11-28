@@ -26,12 +26,6 @@ BS Software Engineering — SZABIST University Islamabad
 <img src="https://skillicons.dev/icons?i=html,js,supabase,mysql,git,github" />
 </p>
 
-### GitHub Statistics
-
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=hammadahmadghalib&show_icons=true&theme=default&hide_border=true" />
-</p>
-
 ### Contact
 
 Portfolio: https://hammadahmedghalib.github.io/Portfolio/
