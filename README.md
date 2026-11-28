@@ -1,37 +1,19 @@
 # Hammad Ahmad Ghalib
 
-**Full Stack Web Developer | Software Engineering Student**
+Full Stack Web Developer · Software Engineering Student at SZABIST University Islamabad
 
-Software Engineering student at SZABIST University Islamabad, focused on building modern, responsive websites and web applications.
+---
 
-### Education
-BS Software Engineering — SZABIST University Islamabad
+### My Stack
 
-### Technical Skills
-- HTML, JavaScript
-- Supabase, MySQL
-- Git & GitHub
-- Frontend Development
-- Backend Integration
-- REST API Integration
-- Database Design & Management
-- CRUD Operations
-- Authentication & Authorization
-- Responsive Web Development
-- E-commerce Development
+```text
+HTML · JavaScript · SQL
+Frontend Development · Responsive Web Design
+Supabase · MySQL · REST APIs
+Authentication · Database Management
+Git · GitHub · Vercel · GitHub Pages
+```
 
-### Tech Stack
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,js,supabase,mysql,git,github" />
-</p>
-
-### Contact
-
-Portfolio: https://hammadahmedghalib.github.io/Portfolio/
-
-Email: ha8137915@gmail.com
-
-GitHub: https://github.com/hammadahmadghalib
-
-Location: Islamabad, Pakistan
+[Portfolio](https://hammadahmedghalib.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/hammad-ahmad463/) · [Email](mailto:hammad463905@gmail.com)
