@@ -1,9 +1,3 @@
-# Hammad Ahmad Ghalib
-
-Full Stack Web Developer · Software Engineering Student at SZABIST University Islamabad
-
----
-
 ### My Stack
 
 ```text
