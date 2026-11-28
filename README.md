@@ -16,4 +16,4 @@ Git · GitHub · Vercel · GitHub Pages
 
 ---
 
-[Portfolio]([https://hammadahmedghalib.github.io/Portfolio/](https://hammadahmadghalib.github.io/Portfolio/)) · [LinkedIn](https://www.linkedin.com/in/hammad-ahmad463/) · [Email](mailto:hammad463905@gmail.com)
+[Portfolio](https://hammadahmadghalib.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/hammad-ahmad463/) · [Email](mailto:hammad463905@gmail.com)
